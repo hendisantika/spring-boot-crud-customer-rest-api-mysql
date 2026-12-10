@@ -5,8 +5,13 @@ plugins {
 }
 
 group = 'com.hendisantika'
-version = '0.0.1-SNAPSHOT'
-sourceCompatibility = '21'
+version = '0.0.2'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
 
 configurations {
     compileOnly {
